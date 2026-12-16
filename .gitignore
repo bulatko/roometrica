@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+.cache/
+artifacts/private/
+*.log
+artifacts/*.tgz
+artifacts/dependency-archives/
+.env
+data/
